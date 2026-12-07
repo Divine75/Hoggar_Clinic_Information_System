@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Hoggar Clinic Logo">
+  <defs>
+    <linearGradient id="hcisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#0D9488"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#hcisGrad)"/>
+  <path d="M27 16h10v11h11v10H37v11H27V37H16V27h11V16z" fill="#FFFFFF"/>
+  <circle cx="48" cy="16" r="4" fill="#2DD4BF"/>
+</svg>
