@@ -1,0 +1,16 @@
+# Environment & OS files
+.env
+.DS_Store
+Thumbs.db
+
+# Dependencies & logs
+vendor/
+*.log
+/storage/logs/*
+
+# IDE files
+.vscode/
+.idea/
+
+# Reference Word doc (optional - remove if you want it tracked)
+# HCIS_MVP_Execution_Plan-v3.docx
