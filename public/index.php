@@ -20,7 +20,6 @@ renderHeader('Dashboard', $user, 'dashboard');
   <h2>Welcome, <?= htmlspecialchars($user['full_name']) ?></h2>
   <p style="color:#64748B;margin-bottom:0;">
     Active Role: <span class="badge"><?= htmlspecialchars($user['role']) ?></span>
-    &nbsp;|&nbsp; Current Sprint: <strong>Rotation 1 (Weeks 1–3): Foundation &amp; Feature 1</strong>
   </p>
 </div>
 
@@ -39,9 +38,9 @@ renderHeader('Dashboard', $user, 'dashboard');
   </div>
 
   <div class="card">
-    <h3>Upcoming Rotations</h3>
-    <p style="margin:0.4rem 0;"><span class="badge badge-locked">Rotation 2</span> Scheduling, Triage, ICD-10 &amp; SMS</p>
-    <p style="margin:0.4rem 0;"><span class="badge badge-locked">Rotation 3</span> Pharmacy, Billing &amp; Payment Sandbox</p>
+    <h3>Clinic Modules</h3>
+    <p style="margin:0.4rem 0;"><span class="badge">Clinical</span> <a href="appointments.php">Scheduling &amp; Queue</a> · <a href="triage.php">Triage</a> · <a href="consultation.php">Consultation</a></p>
+    <p style="margin:0.4rem 0;"><span class="badge">Dispensing</span> <a href="pharmacy.php">Pharmacy</a> · <a href="billing.php">Billing &amp; Sandbox</a></p>
   </div>
 </div>
 <?php renderFooter(); ?>
