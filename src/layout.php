@@ -13,6 +13,11 @@ function renderHeader(string $title, array $user, string $activeNav = 'dashboard
     $safeRole = htmlspecialchars($user['role']);
     $dashClass = $activeNav === 'dashboard' ? 'active' : '';
     $patientsClass = $activeNav === 'patients' ? 'active' : '';
+    $apptsClass = $activeNav === 'appointments' ? 'active' : '';
+    $triageClass = $activeNav === 'triage' ? 'active' : '';
+    $consultClass = $activeNav === 'consultation' ? 'active' : '';
+    $pharmClass = $activeNav === 'pharmacy' ? 'active' : '';
+    $billingClass = $activeNav === 'billing' ? 'active' : '';
     echo <<<HTML
 <!DOCTYPE html>
 <html lang="en">
@@ -28,12 +33,17 @@ function renderHeader(string $title, array $user, string $activeNav = 'dashboard
     <img src="../assets/images/logo.svg" alt="Hoggar Clinic Logo">
     <div>
       <div class="brand-title">Hoggar Clinic Information System</div>
-      <div class="brand-sub">Rotation 1 MVP · Foundation &amp; Patient Registry</div>
+      <div class="brand-sub">Full Clinic Workflow (Patients → Billing)</div>
     </div>
   </a>
   <nav class="nav-links">
     <a href="index.php" class="{$dashClass}">Dashboard</a>
-    <a href="patients.php" class="{$patientsClass}">Patients (Feature 1)</a>
+    <a href="patients.php" class="{$patientsClass}">Patients</a>
+    <a href="appointments.php" class="{$apptsClass}">Appointments</a>
+    <a href="triage.php" class="{$triageClass}">Triage</a>
+    <a href="consultation.php" class="{$consultClass}">Consultation</a>
+    <a href="pharmacy.php" class="{$pharmClass}">Pharmacy</a>
+    <a href="billing.php" class="{$billingClass}">Billing</a>
     <span class="role-pill">{$safeName} · {$safeRole}</span>
     <a href="logout.php">Logout</a>
   </nav>
