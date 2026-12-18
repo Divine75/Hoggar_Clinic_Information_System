@@ -37,7 +37,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 $readyForBilling = listAppointments($pdo, 'PHARM_BILLING');
 $invoices = listInvoices($pdo);
 
-renderHeader('Billing & Payment Sandbox', $user, 'billing');
+renderHeader('Billing & Payments', $user, 'billing');
 ?>
 <?php if ($error): ?><div class="alert alert-error"><?= htmlspecialchars($error) ?></div><?php endif; ?>
 <?php if ($success): ?><div class="alert alert-success"><?= htmlspecialchars($success) ?></div><?php endif; ?>
@@ -62,7 +62,7 @@ renderHeader('Billing & Payment Sandbox', $user, 'billing');
 </div>
 
 <div class="card">
-  <h2>Invoices &amp; Sandbox Payments</h2>
+  <h2>Invoices &amp; Payments</h2>
   <table>
     <thead>
       <tr>
@@ -97,7 +97,7 @@ renderHeader('Billing & Payment Sandbox', $user, 'billing');
                   <option value="Card">Card</option>
                   <option value="MoMo">MoMo</option>
                 </select>
-                <button type="submit" class="btn btn-primary">Pay (Sandbox)</button>
+                <button type="submit" class="btn btn-primary">Pay</button>
               </form>
             <?php else: ?>
               <span style="color:#64748B;">Paid</span>
