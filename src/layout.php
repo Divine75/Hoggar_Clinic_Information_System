@@ -29,14 +29,21 @@ function renderHeader(string $title, array $user, string $activeNav = 'dashboard
 </head>
 <body>
 <header class="topbar">
-  <a href="index.php" class="brand">
-    <img src="../assets/images/logo.svg" alt="Hoggar Clinic Logo">
-    <div>
-      <div class="brand-title">Hoggar Clinic Information System</div>
-      <div class="brand-sub">Full Clinic Workflow (Patients → Billing)</div>
-    </div>
-  </a>
-  <nav class="nav-links">
+  <div class="topbar-row">
+    <a href="index.php" class="brand">
+      <img src="../assets/images/logo.svg" alt="Hoggar Clinic Logo">
+      <div>
+        <div class="brand-title">Hoggar Clinic Information System</div>
+        <div class="brand-sub">Full Clinic Workflow (Patients → Billing)</div>
+      </div>
+    </a>
+    <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </button>
+  </div>
+  <nav class="nav-links" id="primary-nav">
     <a href="index.php" class="{$dashClass}">Dashboard</a>
     <a href="patients.php" class="{$patientsClass}">Patients</a>
     <a href="appointments.php" class="{$apptsClass}">Appointments</a>
@@ -56,6 +63,25 @@ function renderFooter(): void
 {
     echo <<<HTML
 </main>
+<script>
+(function () {
+  var btn = document.getElementById('nav-toggle');
+  var nav = document.getElementById('primary-nav');
+  if (!btn || !nav) return;
+  btn.addEventListener('click', function () {
+    var isOpen = nav.classList.toggle('is-open');
+    btn.classList.toggle('is-open', isOpen);
+    btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && nav.classList.contains('is-open')) {
+      nav.classList.remove('is-open');
+      btn.classList.remove('is-open');
+      btn.setAttribute('aria-expanded', 'false');
+    }
+  });
+})();
+</script>
 </body>
 </html>
 HTML;
