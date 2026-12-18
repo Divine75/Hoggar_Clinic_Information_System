@@ -40,7 +40,7 @@ renderHeader('Dashboard', $user, 'dashboard');
   <div class="card">
     <h3>Clinic Modules</h3>
     <p style="margin:0.4rem 0;"><span class="badge">Clinical</span> <a href="appointments.php">Scheduling &amp; Queue</a> · <a href="triage.php">Triage</a> · <a href="consultation.php">Consultation</a></p>
-    <p style="margin:0.4rem 0;"><span class="badge">Dispensing</span> <a href="pharmacy.php">Pharmacy</a> · <a href="billing.php">Billing &amp; Sandbox</a></p>
+    <p style="margin:0.4rem 0;"><span class="badge">Dispensing</span> <a href="pharmacy.php">Pharmacy</a> · <a href="billing.php">Billing</a></p>
   </div>
 </div>
 <?php renderFooter(); ?>
